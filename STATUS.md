@@ -1,3 +1,3 @@
-- [![签到状态](https://github.com/zhouLife/Cloud189-Actions/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/zhouLife/Cloud189-Actions/actions/workflows/main.yml) <br> 签到时间：2026-12-12 11:32:49
+- [![签到状态](https://github.com/zhouLife/Cloud189-Actions/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/zhouLife/Cloud189-Actions/actions/workflows/main.yml) <br> 签到时间：2026-12-13 10:07:56
 - 开始执行帐号1
-- 帐号1执行出错: HTTPSConnectionPool(host='open.e.189.cn', port=443): Read timed out. (read timeout=10)
+- 帐号1执行出错: 获取 appConf 失败: {'result': 22001, 'msg': '非正确来源'}
