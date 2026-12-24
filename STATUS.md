@@ -1,3 +1,3 @@
-- [![签到状态](https://github.com/zhouLife/Cloud189-Actions/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/zhouLife/Cloud189-Actions/actions/workflows/main.yml) <br> 签到时间：2026-12-24 01:28:32
+- [![签到状态](https://github.com/zhouLife/Cloud189-Actions/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/zhouLife/Cloud189-Actions/actions/workflows/main.yml) <br> 签到时间：2026-12-25 01:23:01
 - 开始执行帐号1
-- 帐号1执行出错: HTTPSConnectionPool(host='open.e.189.cn', port=443): Max retries exceeded with url: /api/logbox/config/encryptConf.do (Caused by NewConnectionError("HTTPSConnection(host='open.e.189.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+- 帐号1执行出错: 获取 appConf 失败: {'result': 22001, 'msg': '非正确来源'}
